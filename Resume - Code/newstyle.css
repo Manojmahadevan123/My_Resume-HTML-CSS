@@ -1,0 +1,93 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: rgb(231, 160, 160);
+    color: black;
+    border: #a39c9d;
+
+}
+
+.resume-header {
+    text-align: center;
+    background: #004080;
+    color: white;
+    padding: 15px;
+    width: 58%;
+    align-items: center;
+    margin-left: 275px;
+                        
+}
+
+
+section {
+    max-width: 800px;
+    margin: auto;
+    padding: 15px;
+    border-bottom: 1px solid #ccc;
+    background-color: rgb(228, 204, 173)  ;
+}
+
+h2 {
+    color: #004080;
+}
+
+.skills-list {
+    list-style: none;
+    padding: 0;
+}
+
+.skills-list li {
+    background: #a39c9d;
+    display: inline-block;
+    padding: 5px 10px;
+    margin: 5px;
+    border-radius: 4px;
+}
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit:cover;
+    border: 3px solid #004080;
+    align-items: first baseline;
+    border-image: 200px solid #004080;
+}
+.linkedIn {
+    color: #c9eee4;
+}
+.github {
+    color: #cadbea;
+}
+
+
+.resume-footer {
+    text-align: center;
+    background: #004080;
+    color: white;
+    padding: 10px;
+}
+
+.resume-footer a {
+    color: white;
+    text-decoration: none;
+}
+.project-item{
+    border:  solid #ccc;
+    border-radius: 4px;
+    padding: 10px;
+    margin: 10px 0;
+}
+/* .education-item {
+    border: solid #ccc;
+    border-radius: 4px;
+    padding: 10px;
+    margin: 10px 0;
+}
+.skills-list{
+    border: solid #ccc;
+    border-radius: 4px;
+    padding: 10px;
+    margin: 10px 0;
+} */

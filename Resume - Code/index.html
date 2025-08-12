@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manoj M - Resume</title>
+    <link rel="stylesheet" href="oldstyle.css">
+</head>
+<body>
+
+<div id="progressBar"></div>
+
+<header>
+    <img src="Picsart_25-07-21_20-14-41-575.jpg" alt="Manoj M" class="profile-pic">
+    <h1>Manoj M</h1>
+    <p>Namakkal, Tamil Nadu</p>
+    <p>
+        <a href="tel:+916382829163">📞 +91-6382829163</a> |
+        <a href="mailto:manojsanthi60@gmail.com">📧 manojsanthi60@gmail.com</a> |
+        <a href="https://linkedin.com/in/manoj-m-63a649261" target="_blank">LinkedIn</a> |
+        <a href="https://github.com/Manojmahadevan123" target="_blank">GitHub</a>
+    </p>
+    <div class="header-buttons">
+        <button id="themeToggle">🌙 Dark Mode</button>
+        <a href="Manoj_Resume.pdf" download class="download-btn">📄 Download Resume</a>
+    </div>
+</header>
+
+<section>
+    <h2>Education</h2>
+    <div class="item">
+        <h3><a href="https://mec.edu.in/">Muthayammal Engineering College, Rasipuram</a></h3>
+        <p>B.E. Computer Science and Engineering | CGPA: 8.0 (2022 – Present)</p>
+    </div>
+    <div class="item">
+        <h3><a href="#">Little Angels Matric Higher Secondary School, Namakkal</a></h3>
+        <p>HSC - Computer Science Stream | 80% (2022)</p>
+        <p>SSLC | 70% (2020)</p>
+    </div>
+</section>
+
+<section>
+    <h2>Projects</h2>
+    <div class="item">
+        <h3>Stock Market Insight with Candlestick Scanner</h3>
+        <p><strong>Tech:</strong> Java, Python, Charting Tools</p>
+        <p>Built a candlestick pattern scanner using technical indicators and real-time charting.</p>
+    </div>
+    <div class="item">
+        <h3>Gas Leakage Detection System</h3>
+        <p><strong>Tech:</strong> Arduino, MQ-2 Sensor, IoT, Blynk</p>
+        <p>Monitors gas levels and alerts users via Blynk app. Showcased in a 24-hour hackathon.</p>
+    </div>
+    <div class="item">
+        <h3>Smart Room Controller</h3>
+        <p><strong>Tech:</strong> Arduino, Blynk, IoT</p>
+        <p>Automated lighting control with mobile notifications.</p>
+    </div>
+</section>
+
+<section>
+    <h2>Experience</h2>
+    <div class="item">
+        <h3>Full Stack Developer Intern</h3>
+        <p>Way2Skills, Namakkal (2025 – Present)</p>
+        <p>Worked on Java-based full-stack development.</p>
+    </div>
+    <div class="item">
+        <h3>Java Microservices Intern</h3>
+        <p>Zealous Tech Corp, Salem (Dec 2024 – Jan 2024)</p>
+        <p>Learned microservices architecture and backend services.</p>
+    </div>
+    <div class="item">
+        <h3>Freelance Graphic Designer</h3>
+        <p>(2025 – Present)</p>
+        <p>Designed social media posters and marketing assets.</p>
+    </div>
+</section>
+
+<section>
+    <h2>Technical Skills</h2>
+    <ul class="skills">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Java</li>
+        <li>SQL</li>
+        <li>GitHub</li>
+        <li>MS Office</li>
+        <li>Arduino IDE</li>
+        <li>VS Code</li>
+        <li>Blynk</li>
+        <li>Graphic Design</li>
+        <li>UI/UX Design (Learning)</li>
+    </ul>
+</section>
+
+<section>
+    <h2>Personal Skills</h2>
+    <p>Problem Solving, Adaptability, Presentation Skills, Team Collaboration</p>
+</section>
+
+<section>
+    <h2>Achievements & Certifications</h2>
+    <ul>
+        <li>Hackathon Participation Certificate - BIT V-PRAYUKTI’25</li>
+        <li>Social Media Poster Creation - Infosys Springboard</li>
+        <li>AI Integrated Graphic Design Workshop - Dream Zone</li>
+        <li>Essential Photoshop - Udemy</li>
+    </ul>
+</section>
+
+<footer>
+    <p>© 2025 Manoj M | <a href="mailto:manojsanthi60@gmail.com">📧 Contact Me</a></p>
+</footer>
+
+<script>
+    const toggleBtn = document.getElementById('themeToggle');
+    toggleBtn.addEventListener('click', () => {
+        document.body.classList.toggle('dark');
+        toggleBtn.textContent = document.body.classList.contains('dark') ? '☀️ Light Mode' : '🌙 Dark Mode';
+    });
+
+    window.onscroll = function() {
+        let winScroll = document.documentElement.scrollTop || document.body.scrollTop;
+        let height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+        let scrolled = (winScroll / height) * 100;
+        document.getElementById("progressBar").style.width = scrolled + "%";
+    };
+</script>
+
+</body>
+</html>
